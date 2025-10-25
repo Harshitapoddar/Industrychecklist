@@ -1,0 +1,6 @@
+| Risk                   | Impact on Business                   | Likelihood | Current Controls  | Mitigation Action            | Owner           |
+| ---------------------- | ------------------------------------ | ---------- | ----------------- | ---------------------------- | --------------- |
+| Phishing email targets | Loss of revenue, reputational damage | High       | Email filters     | Employee training, MFA       | Ops Manager     |
+| AI decision bias       | Wrong marketing/loan decisions       | Medium     | Review process    | AI governance audit          | CTO             |
+| Ransomware attack      | System downtime, revenue loss        | Medium     | Backup, antivirus | Disaster recovery plan       | IT Head         |
+| Data leak via apps     | Regulatory penalties                 | Medium     | App policy        | Restrict apps, monitor usage | Compliance Lead |
