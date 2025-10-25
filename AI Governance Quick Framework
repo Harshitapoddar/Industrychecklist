@@ -1,0 +1,7 @@
+| Step              | Business Question                     | Actionable Example                  |
+| ----------------- | ------------------------------------- | ----------------------------------- |
+| Purpose & Scope   | Why is AI used in the business?       | E.g., Predict customer churn        |
+| Data & Privacy    | Is the data accurate and protected?   | Data anonymization, GDPR compliance |
+| Bias & Fairness   | Are AI decisions fair?                | Periodic bias testing on outputs    |
+| Accountability    | Who owns AI outcomes?                 | AI Governance Officer assigned      |
+| Continuous Review | Are AI models performing as intended? | Monthly performance & risk review   |
